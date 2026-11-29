@@ -11,18 +11,17 @@
 <meta property="og:title" content="Planeta Eventos · Um parque de diversões dentro da sua festa">
 <meta property="og:description" content="Buffet infantil e adulto na Av. Mato Grosso, Vivenda do Bosque, Campo Grande.">
 <meta property="og:image" content="img/parque.jpg">
-<meta name="theme-color" content="#0E1B3D">
+<meta name="theme-color" content="#121110">
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='20' fill='%23B7E61A'/%3E%3Cellipse cx='32' cy='32' rx='30' ry='9' fill='none' stroke='%23FF7A1A' stroke-width='5' transform='rotate(-20 32 32)'/%3E%3C/svg%3E">
+<link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Modelo: Planeta Eventos (buffet infantil e adulto). Paleta tirada do próprio salão: azul-noite do "planeta",
-   verde-limão e laranja dos brinquedos. Unbounded + Instrument Sans (par novo, ainda não usado nos outros modelos). */
+/* Modelo: Planeta Eventos (buffet infantil e adulto). Paleta tirada do logo da empresa: preto e dourado. Unbounded + Instrument Sans (par novo, ainda não usado nos outros modelos). */
 :root{
-  --noite:#0E1B3D; --noite2:#16275A; --limao:#B7E61A; --limao-esc:#8FB80E;
-  --laranja:#FF7A1A; --creme:#FFF8EC; --papel:#FFFFFF; --tinta:#14183A; --cinza:#55607A; --linha:#E6DDCB;
+  --noite:#121110; --noite2:#1E1C19; --limao:#E8B93A; --limao-esc:#A8740F;
+  --laranja:#A8740F; --creme:#FFF8EC; --papel:#FFFFFF; --tinta:#14183A; --cinza:#55607A; --linha:#E6DDCB;
   --r:14px; --wrap:1200px; --gut:clamp(16px,4vw,40px);
   --ease:cubic-bezier(.2,.8,.2,1);
 }
@@ -41,10 +40,10 @@ h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.05;letter-spac
 .modelo{background:var(--laranja);color:#1a0d00;text-align:center;font-size:14px;font-weight:600;padding:8px var(--gut)}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:50;background:rgba(14,27,61,.92);backdrop-filter:blur(10px);color:#fff}
+.nav{position:sticky;top:0;z-index:50;background:rgba(18,17,16,.92);backdrop-filter:blur(10px);color:#fff}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Unbounded;font-weight:800;font-size:18px;letter-spacing:-.02em}
-.marca svg{width:34px;height:34px}
+.marca img{width:40px;height:40px;border-radius:50%}
 .nav ul{display:flex;gap:28px;list-style:none;font-weight:500;font-size:15px}
 .nav ul a{text-decoration:none;opacity:.85;background:linear-gradient(var(--limao),var(--limao)) 0 100%/0 2px no-repeat;transition:background-size .3s var(--ease),opacity .2s}
 .nav ul a:hover{opacity:1;background-size:100% 2px}
@@ -52,7 +51,7 @@ h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.05;letter-spac
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(0,0,0,.45)}
 .btn:active{transform:translateY(0) scale(.97)}
 .btn-limao{background:var(--limao);color:var(--noite)}
-.btn-limao:hover{background:#C6F230}
+.btn-limao:hover{background:#F2C95A}
 .btn-borda{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
 .btn-borda:hover{box-shadow:inset 0 0 0 2px #fff}
 .btn svg{width:20px;height:20px}
@@ -61,7 +60,7 @@ h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.05;letter-spac
 /* hero */
 .hero{position:relative;min-height:calc(100svh - 104px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--noite)}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62;transform:scale(1.06);animation:respira 1.6s var(--ease) forwards}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,27,61,.25) 0%,rgba(14,27,61,.1) 35%,rgba(14,27,61,.92) 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,17,16,.25) 0%,rgba(18,17,16,.1) 35%,rgba(18,17,16,.92) 100%)}
 .hero .wrap{position:relative;z-index:2;padding-bottom:clamp(40px,7vh,80px)}
 .selo{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;font-size:15px;font-weight:600}
 .selo b{color:var(--limao)}
@@ -87,6 +86,7 @@ h2{font-size:clamp(32px,4.6vw,60px);font-weight:800;max-width:18ch}
 .frase span{color:rgba(255,255,255,.22);transition:color .4s}
 .frase span.on{color:#fff}
 .frase span.on.v{color:var(--limao)}
+.juntos .rotulo,.visita .rotulo{color:var(--limao)}
 .juntos p{color:rgba(255,255,255,.78);margin-top:22px;max-width:48ch}
 .foto{overflow:hidden;border-radius:var(--r)}
 .foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
@@ -97,7 +97,7 @@ h2{font-size:clamp(32px,4.6vw,60px);font-weight:800;max-width:18ch}
 .atracoes .topo{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
 .ingressos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .ingresso{background:var(--papel);border-radius:var(--r);overflow:hidden;position:relative;transition:transform .25s var(--ease),box-shadow .25s var(--ease);box-shadow:0 1px 0 var(--linha)}
-.ingresso:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(14,27,61,.45)}
+.ingresso:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(18,17,16,.45)}
 .ingresso .foto{border-radius:0;aspect-ratio:4/5}
 .ingresso .canhoto{position:relative;padding:18px 18px 20px;border-top:2px dashed var(--linha)}
 .ingresso .canhoto::before,.ingresso .canhoto::after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:var(--creme)}
@@ -112,7 +112,7 @@ h2{font-size:clamp(32px,4.6vw,60px);font-weight:800;max-width:18ch}
 .festas .foto{aspect-ratio:3/4;position:sticky;top:96px}
 .lista{list-style:none;margin-top:36px;border-top:1px solid var(--linha)}
 .lista li{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--linha);transition:padding .25s var(--ease),background .25s}
-.lista li:hover{padding-left:10px;background:linear-gradient(90deg,#F6FBE2,transparent)}
+.lista li:hover{padding-left:10px;background:linear-gradient(90deg,#FBF3DD,transparent)}
 .lista .n{font-family:Unbounded;font-weight:700;color:var(--limao-esc);font-size:15px}
 .lista h3{font-size:clamp(19px,2vw,24px);font-weight:700}
 .lista span.d{color:var(--cinza);font-size:15px;text-align:right}
@@ -134,6 +134,15 @@ h2{font-size:clamp(32px,4.6vw,60px);font-weight:800;max-width:18ch}
 .nota{display:flex;align-items:baseline;gap:14px;margin-top:10px}
 .nota strong{font-family:Unbounded;font-size:clamp(56px,7vw,96px);font-weight:800;line-height:1}
 
+/* orçamento */
+.orcamento .grade{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+.itens{list-style:none;counter-reset:i;display:grid;gap:12px}
+.itens li{counter-increment:i;display:grid;grid-template-columns:52px 1fr;column-gap:16px;align-items:center;background:var(--papel);border-radius:var(--r);padding:18px 20px;transition:transform .25s var(--ease)}
+.itens li:hover{transform:translateX(4px)}
+.itens li::before{content:counter(i);grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--noite);color:var(--limao);display:grid;place-items:center;font-family:Unbounded;font-weight:800}
+.itens b{font-size:18px}.itens span{color:var(--cinza);font-size:15px}
+@media (max-width:820px){.orcamento .grade{grid-template-columns:1fr}}
+
 /* passos */
 .passos .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:48px;counter-reset:p}
 .passo{border-top:3px solid var(--noite);padding-top:22px}
@@ -152,7 +161,7 @@ h2{font-size:clamp(32px,4.6vw,60px);font-weight:800;max-width:18ch}
 .mapa{border-radius:var(--r);overflow:hidden;min-height:380px;background:var(--noite2)}
 .mapa iframe{width:100%;height:100%;min-height:380px;border:0;filter:saturate(.85)}
 
-footer{background:#0A1430;color:rgba(255,255,255,.7);padding:40px 0 110px;font-size:14px}
+footer{background:#0A0908;color:rgba(255,255,255,.7);padding:40px 0 110px;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer a{color:#fff}
 
@@ -194,18 +203,19 @@ footer a{color:#fff}
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<div class="modelo">Modelo de demonstração feito por Luiz Renato · fotos do Google, a gente troca pelas suas</div>
+<div class="modelo">Modelo de demonstração feito por Luiz Renato · fotos do Google e logo do Instagram, a gente troca pelas suas</div>
 
 <header class="nav">
   <div class="wrap">
     <a class="marca" href="#topo" aria-label="Planeta Eventos, início">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="18" fill="#B7E61A"/><ellipse cx="32" cy="32" rx="29" ry="9" fill="none" stroke="#FF7A1A" stroke-width="5" transform="rotate(-20 32 32)"/></svg>
+      <img src="img/logo.png" alt="" width="40" height="40">
       Planeta Eventos
     </a>
     <ul>
       <li><a href="#atracoes">Atrações</a></li>
       <li><a href="#festas">Festas</a></li>
       <li><a href="#espaco">O espaço</a></li>
+      <li><a href="#orcamento">Orçamento</a></li>
       <li><a href="#visita">Como chegar</a></li>
     </ul>
     <a class="btn btn-limao" href="https://wa.me/5567984065900?text=Ol%C3%A1!%20Quero%20agendar%20uma%20visita%20ao%20Planeta%20Eventos." target="_blank" rel="noopener">
@@ -321,6 +331,23 @@ footer a{color:#fff}
           <figcaption><cite>Anne M.<span>aniversário da Olívia</span></cite></figcaption>
         </figure>
       </div>
+    </div>
+  </section>
+
+  <section class="orcamento" id="orcamento" aria-labelledby="t-orc">
+    <div class="wrap grade">
+      <div>
+        <span class="rotulo">Quanto custa</span>
+        <h2 id="t-orc">Seu orçamento sai do seu jeito de festa.</h2>
+        <p class="sub">O Planeta não trabalha com tabela fixa: o valor é montado para a sua data. Mande estes quatro dados no WhatsApp e receba o orçamento.</p>
+        <div class="acoes"><a class="btn btn-limao" href="https://wa.me/5567984065900?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento.%20Data%3A%20%20Convidados%3A%20%20Tipo%20de%20festa%3A" target="_blank" rel="noopener">Pedir orçamento</a></div>
+      </div>
+      <ol class="itens">
+        <li><b>Data e horário</b><span>dia de semana e fim de semana mudam o valor</span></li>
+        <li><b>Número de convidados</b><span>adultos e crianças</span></li>
+        <li><b>Cardápio do buffet</b><span>você escolhe o que vai ser servido</span></li>
+        <li><b>Tema e decoração</b><span>do tema à mesa do bolo</span></li>
+      </ol>
     </div>
   </section>
 
